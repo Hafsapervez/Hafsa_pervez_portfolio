@@ -203,7 +203,7 @@ const Contact = ({ darkMode }) => {
                 <div>
                   <p className={`text-sm ${darkMode ? 'text-gray-400' : 'text-gray-500'}`}>Connect on</p>
                   <a 
-                    href="https://www.linkedin.com/in/hafsa-pervez-3210402a6/" 
+                    href="https://www.linkedin.com/in/hafza-pervez-3210402a6/" 
                     target="_blank" 
                     rel="noopener noreferrer"
                     className={`hover:text-purple-500 transition-colors ${darkMode ? 'text-gray-300' : 'text-gray-700'}`}
