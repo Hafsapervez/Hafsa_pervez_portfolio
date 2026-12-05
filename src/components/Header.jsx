@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { FiMoon, FiSun, FiMenu, FiX, FiDownload } from "react-icons/fi";
-// import DownloadCV from "./DownloadCV";FiDownload
+import { FiMoon, FiSun, FiMenu, FiX } from "react-icons/fi";
 
 const Header = ({ darkMode, setDarkMode }) => {
   const [open, setOpen] = useState(false);
@@ -53,23 +52,10 @@ const Header = ({ darkMode, setDarkMode }) => {
           >
             {darkMode ? <FiSun size={20} /> : <FiMoon size={20} />}
           </motion.button>
-
-          {/* CV Button for Desktop */}
-          {/* <DownloadCV /> */}
         </nav>
 
         {/* Mobile Controls */}
         <div className="md:hidden flex items-center gap-2">
-          {/* Mobile Download CV Icon */}
-          <a
-            href="/documents/Hafza_Pervez_CV.pdf"
-            download="Hafza_Pervez_CV.pdf"
-            className="p-2 rounded-full hover:bg-gray-700 dark:hover:bg-gray-200 transition-colors"
-            aria-label="Download CV"
-          >
-            <FiDownload size={20} />
-          </a>
-
           {/* Dark Mode Button */}
           <button
             onClick={() => setDarkMode(!darkMode)}

@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { FiGithub, FiLinkedin, FiTwitter, FiMail, FiDownload } from 'react-icons/fi';
+import { FiGithub, FiLinkedin, FiTwitter, FiMail } from 'react-icons/fi';
 
 const Hero = ({ darkMode }) => {
   const socialLinks = [
@@ -57,15 +57,6 @@ const Hero = ({ darkMode }) => {
               className="inline-block px-8 py-3 bg-gradient-to-r from-purple-500 to-pink-500 text-white rounded-full font-medium shadow-lg"
             >
               View My Work
-            </motion.a>
-            <motion.a
-              href="/documents/Hafza_Pervez_CV.pdf"
-              download="Hafza_Pervez_CV.pdf"
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
-              className="inline-flex items-center gap-2 px-8 py-3 rounded-full font-medium border border-purple-500 text-purple-400 hover:bg-purple-500/10"
-            >
-              <FiDownload /> Download CV
             </motion.a>
           </div>
         </motion.div>
