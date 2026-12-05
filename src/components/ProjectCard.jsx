@@ -130,7 +130,7 @@ const ProjectCard = ({ project, darkMode }) => {
                 darkMode ? 'bg-purple-600 hover:bg-purple-700' : 'bg-purple-500 hover:bg-purple-600'
               } text-white transition-colors`}
             >
-              <FiExternalLink /> Live Demo(comming soon)
+              <FiExternalLink /> Live Demo
             </a>
           )}
         </div>

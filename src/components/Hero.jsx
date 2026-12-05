@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { FiGithub, FiLinkedin, FiTwitter, FiMail } from 'react-icons/fi';
+import { FiGithub, FiLinkedin, FiTwitter, FiMail, FiDownload } from 'react-icons/fi';
 
 const Hero = ({ darkMode }) => {
   const socialLinks = [
@@ -18,16 +18,20 @@ const Hero = ({ darkMode }) => {
           transition={{ duration: 0.8 }}
         >
           <h1 className="text-4xl md:text-6xl font-bold mb-6">
-            Hi, I'm <span className="text-purple-500">Hafsa Pervez</span>
+            Hi, I'm <span className="text-purple-500">Hafza Pervez</span>
           </h1>
-          
-          <h2 className="text-xl md:text-2xl mb-8 text-gray-500 dark:text-gray-400">
-            Front-End Web Developer
+
+          <h2 className="text-xl md:text-2xl mb-3 text-gray-500 dark:text-gray-400">
+            Full Stack Software Engineer
           </h2>
-          
+          <p className="text-base md:text-lg mb-8 font-medium text-purple-400">
+            .NET · Angular · PostgreSQL
+          </p>
+
           <p className="text-lg mb-12 max-w-2xl mx-auto leading-relaxed">
-            I design and build user-friendly, visually appealing, and responsive websites that focus on 
-            delivering seamless experiences.
+            I build production web applications end to end, from APIs and databases to Angular
+            frontends. For the last 15 months I've worked on Uconia, a construction-planning SaaS
+            used by ~900 people across Ireland.
           </p>
           
           <div className="flex justify-center gap-6 mb-10">
@@ -45,14 +49,25 @@ const Hero = ({ darkMode }) => {
             ))}
           </div>
           
-          <motion.a
-            href="#projects"
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-            className="inline-block px-8 py-3 bg-gradient-to-r from-purple-500 to-pink-500 text-white rounded-full font-medium shadow-lg"
-          >
-            View My Work
-          </motion.a>
+          <div className="flex flex-wrap justify-center gap-4">
+            <motion.a
+              href="#experience"
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+              className="inline-block px-8 py-3 bg-gradient-to-r from-purple-500 to-pink-500 text-white rounded-full font-medium shadow-lg"
+            >
+              View My Work
+            </motion.a>
+            <motion.a
+              href="/documents/Hafza_Pervez_CV.pdf"
+              download="Hafza_Pervez_CV.pdf"
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+              className="inline-flex items-center gap-2 px-8 py-3 rounded-full font-medium border border-purple-500 text-purple-400 hover:bg-purple-500/10"
+            >
+              <FiDownload /> Download CV
+            </motion.a>
+          </div>
         </motion.div>
       </div>
     </section>

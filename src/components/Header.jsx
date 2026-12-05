@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { FiMoon, FiSun, FiMenu, FiX,  } from "react-icons/fi";
+import { FiMoon, FiSun, FiMenu, FiX, FiDownload } from "react-icons/fi";
 // import DownloadCV from "./DownloadCV";FiDownload
 
 const Header = ({ darkMode, setDarkMode }) => {
@@ -9,6 +9,7 @@ const Header = ({ darkMode, setDarkMode }) => {
   const navItems = [
     { name: "Home", href: "#home" },
     { name: "About", href: "#about" },
+    { name: "Experience", href: "#experience" },
     { name: "Projects", href: "#projects" },
     { name: "Contact", href: "#contact" },
   ];
@@ -24,7 +25,7 @@ const Header = ({ darkMode, setDarkMode }) => {
           transition={{ duration: 0.5 }}
           className="text-2xl font-bold bg-gradient-to-r from-purple-500 to-pink-500 bg-clip-text text-transparent"
         >
-          &lt;HafsaPervez/&gt;
+          &lt;HafzaPervez/&gt;
         </motion.a>
 
         {/* Desktop Nav */}
@@ -61,12 +62,12 @@ const Header = ({ darkMode, setDarkMode }) => {
         <div className="md:hidden flex items-center gap-2">
           {/* Mobile Download CV Icon */}
           <a
-            href="/documents/Hafza Pervez Resume.pdf" // put your file path here
-            download
+            href="/documents/Hafza_Pervez_CV.pdf"
+            download="Hafza_Pervez_CV.pdf"
             className="p-2 rounded-full hover:bg-gray-700 dark:hover:bg-gray-200 transition-colors"
-            aria-label="Download Resume"
+            aria-label="Download CV"
           >
-            {/* <FiDownload size={20} /> */}
+            <FiDownload size={20} />
           </a>
 
           {/* Dark Mode Button */}

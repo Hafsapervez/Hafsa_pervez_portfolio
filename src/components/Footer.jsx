@@ -13,7 +13,7 @@ const Footer = ({ darkMode }) => {
           className="flex flex-col items-center"
         >
           <p className="flex items-center mb-4">
-            Made with <FiHeart className="mx-1 text-purple-500" /> by Hafsapervez
+            Made with <FiHeart className="mx-1 text-purple-500" /> by Hafza Pervez
           </p>
           <p className="text-sm text-gray-500">
             © {new Date().getFullYear()} All rights reserved.
